@@ -1,30 +1,29 @@
 import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
-
     container : {
-        flex: 1,
+        marginBottom: 20,
+        width: '100%', 
     },
-
-    text: {
-        color: '#313E50',
-        fontSize: 24,
+    text: { 
+        color: '#E0E0E0',
+        fontSize: 16,
+        marginBottom: 8,
+        fontFamily: 'Roboto_500Medium', 
     },
-
-    textinput: {
-        backgroundColor: 'grey',
-        borderRadius: 8,
-        borderWidth: 8,
-        border: '#fff',
-        width: 120,
-        height: 40
+    textInput: {
+        backgroundColor: '#1E1E1E',
+        color: '#FFFFFF',         
+        borderRadius: 10,
+        paddingHorizontal: 15,   
+        paddingVertical: 12,     
+        borderWidth: 1,
+        borderColor: '#4A4A4A',    
+        fontSize: 16,
+        fontFamily: 'Roboto_400Regular', 
     },
-
-    textcontainer: {
-        flex: 1,
-    }
-
-
+   
+    
 });
 
-export default styles
+export default styles;

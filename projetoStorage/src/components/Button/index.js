@@ -1,14 +1,13 @@
 import { TouchableOpacity, Text } from "react-native";
-import styles from './styles'
+import styles from './styles';
 
-export default function Button ({ text, onPress }){
+
+export default function Button ({ title, onPress }){ 
     return(
-    <View>
-       <TouchableOpacity style={styles.button} onPress={onPress}>
-        <Text style={styles.text} >
-            {text}
+       <TouchableOpacity style={styles.button} onPress={onPress} activeOpacity={0.7}>
+        <Text style={styles.text}>
+            {title} 
         </Text>
        </TouchableOpacity>
-       </View> 
     );
 }
